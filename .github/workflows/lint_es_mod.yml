@@ -95,7 +95,7 @@ jobs:
         uses: actions/checkout@v6.0.2
 
       - name: Run Text Linter
-        uses: zImpact/renpy_text_linter@68eb3138aacde27b0bd5db031fa66e0fb29da35b
+        uses: zImpact/renpy_text_linter@v1.0.13
         with:
           files: "${{ inputs.grammar_check_files }}"
           exclusions: "${{ inputs.exclusions }}"
