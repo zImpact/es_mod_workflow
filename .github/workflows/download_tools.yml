@@ -49,7 +49,7 @@ jobs:
         if: steps.cache-game.outputs.cache-hit != 'true'
         run: |
           mkdir -p ./game_files
-          pip install gdown
-          gdown --id "${{ inputs.google_drive_id }}" -O "Everlasting Summer.zip"
+          python -m pip install gdown
+          gdown "${{ inputs.google_drive_id }}" -O "Everlasting Summer.zip"
           unzip -q "Everlasting Summer.zip" -d "./game_files"
           rm "Everlasting Summer.zip"
